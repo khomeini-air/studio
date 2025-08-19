@@ -40,7 +40,7 @@ export function ConcertCard({ concert }: { concert: Concert }) {
         <ul className="space-y-3 text-sm text-foreground">
             <li className="flex items-center gap-3">
                 <Calendar className="w-4 h-4 text-accent" />
-                <span>{date.toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}</span>
+                <span>{new Date(date).toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' })}</span>
             </li>
             <li className="flex items-center gap-3">
                 <Users className="w-4 h-4 text-accent" />

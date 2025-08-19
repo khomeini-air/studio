@@ -1,7 +1,7 @@
 export interface Concert {
   id: string;
   artist: string;
-  date: Date;
+  date: string; // Changed from Date to string to match API response
   location: string;
   venue: string;
   price: number;
