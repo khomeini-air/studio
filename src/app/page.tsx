@@ -6,7 +6,7 @@ async function getConcerts(): Promise<Concert[]> {
   // In a real app, you'd fetch from your API endpoint.
   // This is a placeholder.
   try {
-    const res = await fetch('http://localhost:3001/concerts', { cache: 'no-store' });
+    const res = await fetch('http://localhost:8080/concerts', { cache: 'no-store' });
     if (!res.ok) {
       throw new Error('Failed to fetch concerts');
     }

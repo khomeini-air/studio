@@ -5,7 +5,7 @@ import type { Concert } from '@/types';
 
 async function findConcertById(id: string): Promise<Concert | undefined> {
   try {
-    const res = await fetch(`http://localhost:3001/concerts/${id}`, { cache: 'no-store' });
+    const res = await fetch(`http://localhost:8080/concerts/${id}`, { cache: 'no-store' });
     if (!res.ok) {
       return undefined;
     }
@@ -32,7 +32,7 @@ export async function bookTicket(concertId: string) {
 
   try {
     const userId = '123'; // Hardcoded user ID for now
-    const response = await fetch(`http://localhost:3001/user/${userId}/concert/book`, {
+    const response = await fetch(`http://localhost:8080/user/${userId}/concert/book`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
